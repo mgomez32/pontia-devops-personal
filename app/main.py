@@ -6,8 +6,8 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session, sessionmaker
 
 from .database import engine as default_engine, build_engine
-from .models import Base, Account, Movement
-from .schemas import AccountCreate, AccountRead, AccountUpdate, MovementCreate, MovementRead
+from .models import Base, Account  # , Movement  (sin endpoints de movimientos todavía)
+from .schemas import AccountCreate, AccountRead, AccountUpdate  # , MovementCreate, MovementRead
 
 VERSION =  "1.0.0"
 
