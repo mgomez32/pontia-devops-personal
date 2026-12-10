@@ -2,7 +2,7 @@ import os
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
-DATABASE_URL = "sqlite:///./banco.db"
+DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./banco.db")
 
 def build_engine(database_url: str = DATABASE_URL):
     connect_args = {"check_same_thread": False} if database_url.startswith("sqlite") else {}

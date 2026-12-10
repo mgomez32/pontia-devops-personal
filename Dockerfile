@@ -6,8 +6,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     DATABASE_URL=sqlite:////data/banco.db
 
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r app/requirements.txt
+COPY app/requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app ./app
 RUN mkdir -p /data
