@@ -11,6 +11,7 @@ from .schemas import AccountCreate, AccountRead, AccountUpdate  # , MovementCrea
 
 VERSION =  "1.0.0"
 
+#comentario1 
 
 def create_app(db_engine=None) -> FastAPI:
     db_engine = db_engine or default_engine
